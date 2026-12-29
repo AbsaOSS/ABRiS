@@ -17,9 +17,9 @@
 
 | Scala  | Abris   |
 |:------:|:-------:|
-| 2.11   | [![Maven Central](https://maven-badges.herokuapp.com/maven-central/za.co.absa/abris_2.11/badge.svg)](https://maven-badges.herokuapp.com/maven-central/za.co.absa/abris_2.11) |
-| 2.12   | [![Maven Central](https://maven-badges.herokuapp.com/maven-central/za.co.absa/abris_2.12/badge.svg)](https://maven-badges.herokuapp.com/maven-central/za.co.absa/abris_2.12) |
-| 2.13   | [![Maven Central](https://maven-badges.herokuapp.com/maven-central/za.co.absa/abris_2.13/badge.svg)](https://maven-badges.herokuapp.com/maven-central/za.co.absa/abris_2.13) |
+| 2.11   | [![Maven Central](https://img.shields.io/maven-central/v/za.co.absa/abris_2.11)](https://central.sonatype.com/artifact/za.co.absa/abris_2.11) |
+| 2.12   | [![Maven Central](https://img.shields.io/maven-central/v/za.co.absa/abris_2.12)](https://central.sonatype.com/artifact/za.co.absa/abris_2.12) |
+| 2.13   | [![Maven Central](https://img.shields.io/maven-central/v/za.co.absa/abris_2.13)](https://central.sonatype.com/artifact/za.co.absa/abris_2.13) |
 
 ## Supported versions
 
